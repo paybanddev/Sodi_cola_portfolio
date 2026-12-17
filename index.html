@@ -1,0 +1,355 @@
+<!DOCTYPE html>
+<html lang="en" dir="ltr">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <title>Sodi — Soda is Sodi. Not your average soda, born in Egypt.</title>
+  <meta name="claude:search" content="A design concept for Sodi, an Egyptian soda brand: a bold, animated one-page website in English and Arabic. Visitors scroll through a shattering flavor showcase for Cola, Cola Zero, Lemon and Orange, the brand story, the founder, a throwable can wall and a contact form. Electric blue, lime and orange with faceted shard graphics.">
+  <meta name="robots" content="noindex">
+  <meta name="description" content="Sodi is a bold new soda born in Egypt. Four flavors — Cola, Cola Zero, Lemon and Orange — in 330ml cans and 400ml PET bottles. Not your average soda.">
+  <meta name="theme-color" content="#1f3dff">
+  <link rel="canonical" href="https://www.sodicola.com/">
+  <link rel="alternate" hreflang="en" href="https://www.sodicola.com/">
+  <link rel="alternate" hreflang="ar" href="https://www.sodicola.com/#ar">
+  <link rel="icon" type="image/png" href="img/logo.png">
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="Sodi — Soda is Sodi">
+  <meta property="og:description" content="Not your average soda. Born in Egypt. Built to stand out.">
+  <meta property="og:image" content="https://www.sodicola.com/img/can-cola.webp">
+  <meta name="twitter:card" content="summary_large_image">
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Unbounded:wght@400..900&family=Space+Grotesk:wght@400;500;700&family=Lalezar&family=Cairo:wght@400;600;800&display=swap">
+  <link rel="preload" as="image" href="img/can-cola.webp" type="image/webp" fetchpriority="high">
+  <link rel="stylesheet" href="css/style.css">
+
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "Organization",
+    "name": "Sodi",
+    "alternateName": "Sodicola",
+    "url": "https://www.sodicola.com/",
+    "logo": "https://www.sodicola.com/img/logo.png",
+    "email": "management@sodicola.com",
+    "address": { "@type": "PostalAddress", "addressLocality": "Cairo", "addressCountry": "EG" },
+    "founder": { "@type": "Person", "name": "Adam Karrar" },
+    "sameAs": ["https://instagram.com/sodicola", "https://tiktok.com/@sodicola"]
+  }
+  </script>
+  <script>
+    document.documentElement.classList.add('js');
+    if (matchMedia('(prefers-reduced-motion: reduce)').matches) document.documentElement.classList.add('reduced');
+    try { if (sessionStorage.getItem('sodi-curtain')) document.documentElement.classList.add('curtain-in'); } catch (e) {}
+  </script>
+</head>
+<body>
+  <a class="skip" href="#main" data-i18n="skip">Skip to content</a>
+
+  <!-- Shard curtain used for the language switch -->
+  <div class="curtain" aria-hidden="true">
+    <svg class="curtain__shards" viewBox="0 0 100 100" preserveAspectRatio="none"></svg>
+    <img class="curtain__logo" src="img/logo.png" alt="" width="1287" height="400">
+  </div>
+
+  <header class="hdr">
+    <div class="hdr__bar">
+      <a class="hdr__logo" href="#top" aria-label="Sodi — back to top">
+        <img src="img/logo.png" alt="Sodi" width="1287" height="400">
+      </a>
+      <nav class="hdr__nav" aria-label="Main">
+        <span class="hdr__blob" aria-hidden="true"></span>
+        <a href="#flavours" data-i18n="nav.flavours">Flavors</a>
+        <a href="#story" data-i18n="nav.story">Our story</a>
+        <a href="#archive" data-i18n="nav.archive">Gallery</a>
+      </nav>
+      <div class="hdr__actions">
+        <button class="lang" type="button" data-lang-toggle aria-label="التبديل إلى العربية"><span>عربي</span></button>
+        <a class="hdr__cta" href="#contact"><span data-i18n="cta.reach">Reach out</span></a>
+        <button class="burger" type="button" aria-expanded="false" aria-controls="menu" aria-label="Open menu"><span></span><span></span></button>
+      </div>
+      <span class="hdr__fizz" aria-hidden="true"></span>
+    </div>
+  </header>
+
+  <div class="menu" id="menu" hidden>
+    <nav aria-label="Mobile">
+      <a href="#flavours" style="--c: var(--cola)" data-i18n="nav.flavours">Flavors</a>
+      <a href="#story" style="--c: var(--lemon)" data-i18n="nav.story">Our story</a>
+      <a href="#archive" style="--c: var(--orange)" data-i18n="nav.archive">Gallery</a>
+      <a href="#contact" style="--c: var(--white)" data-i18n="nav.contact">Contact</a>
+    </nav>
+    <p class="menu__foot"><a href="https://instagram.com/sodicola" target="_blank" rel="noopener">Instagram</a> · <a href="https://tiktok.com/@sodicola" target="_blank" rel="noopener">TikTok</a></p>
+    <div class="menu__cans" aria-hidden="true">
+      <img src="img/can-cola.webp" alt="" width="343" height="900" loading="lazy">
+      <img src="img/can-zero.webp" alt="" width="343" height="900" loading="lazy">
+      <img src="img/can-lemon.webp" alt="" width="343" height="900" loading="lazy">
+      <img src="img/can-orange.webp" alt="" width="343" height="900" loading="lazy">
+    </div>
+  </div>
+  <main id="main">
+    <!-- ============ HERO ============ -->
+    <section class="top" id="top" aria-labelledby="hero-title">
+      <div class="top__inner">
+        <div class="top__head">
+          <p class="eyebrow top__eyebrow" data-i18n="hero.sticker">Born in Egypt</p>
+          <h1 class="top__title" id="hero-title">
+            <span class="top__row"><span class="top__soda" data-i18n="hero.soda">Soda</span> <span class="top__is" data-i18n="hero.is">is</span></span>
+            <img class="top__wordmark" src="img/logo.png" alt="Sodi" width="1287" height="400">
+          </h1>
+        </div>
+        <div class="top__cans">
+          <img class="top__can top__can--zero" src="img/can-zero.webp" alt="" width="343" height="900">
+          <img class="top__can top__can--orange" src="img/can-orange.webp" alt="" width="343" height="900">
+          <img class="top__can top__can--lemon" src="img/can-lemon.webp" alt="" width="343" height="900">
+          <img class="top__can top__can--cola" src="img/can-cola.webp" alt="Sodi Cola, Cola Zero, Lemon and Orange cans" width="343" height="900" fetchpriority="high">
+        </div>
+        <div class="top__foot">
+          <p class="top__tag" data-i18n="hero.tag">Not your average soda. Born in Egypt. Built to stand out.</p>
+          <div class="top__ctas">
+            <a class="btn btn--light" href="#flavours" data-magnetic><span data-i18n="cta.flavours">Explore flavors</span></a>
+            <a class="btn btn--ghost" href="#archive" data-magnetic><span data-i18n="cta.archive">View gallery</span></a>
+          </div>
+        </div>
+      </div>
+    </section>
+    <!-- ============ TAPES ============ -->
+    <div class="tapes" aria-hidden="true">
+      <div class="tape tape--a"><div class="tape__track" data-i18n-tape="a"></div></div>
+    </div>
+
+    <!-- ============ STATEMENT ============ -->
+    <section class="statement" aria-labelledby="statement-title">
+      <div class="statement__inner">
+        <p class="eyebrow" data-i18n="man.eyebrow">Bold enough to stand out</p>
+        <h2 class="statement__lead" id="statement-title" data-i18n-html="man.lead">In a market built on legacy, we chose <mark>boldness.</mark></h2>
+        <div class="statement__side">
+          <p class="statement__rest" data-i18n="man.rest">Sodi is the new standard of premium refreshment.</p>
+          <ul class="statement__facts">
+            <li data-i18n="fact.1">Born in Egypt</li>
+            <li data-i18n="fact.2">Zero compromises</li>
+            <li data-i18n="fact.3">Absolute altitude</li>
+          </ul>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ LINE-UP (curved carousel) ============ -->
+    <section class="lineup" id="flavours" aria-labelledby="lineup-title" aria-roledescription="carousel">
+      <div class="lineup__glow" aria-hidden="true"></div>
+      <div class="lineup__inner">
+        <div class="lineup__copy">
+          <h2 class="eyebrow" id="lineup-title" data-i18n="shift.title">The line-up</h2>
+          <div class="lineup__panel" aria-live="polite">
+            <div class="flav" data-flav="cola">
+              <h3 class="flav__name" data-i18n="f.cola">Sodi Cola</h3>
+              <p class="flav__line" data-i18n="f.cola.line">The dark classic. Unapologetic flavor.</p>
+              <ul class="flav__formats"><li data-fmt="can" data-i18n="fmt.can">330ml can</li><li data-fmt="pet" data-i18n="fmt.pet">400ml PET bottle</li></ul>
+            </div>
+            <div class="flav" data-flav="zero">
+              <h3 class="flav__name" data-i18n="f.zero">Sodi Cola Zero</h3>
+              <p class="flav__line" data-i18n="f.zero.line">Maximum impact. Zero sugar.</p>
+              <ul class="flav__formats"><li data-fmt="can" data-i18n="fmt.can">330ml can</li><li data-fmt="pet" data-i18n="fmt.pet">400ml PET bottle</li></ul>
+            </div>
+            <div class="flav" data-flav="lemon">
+              <h3 class="flav__name" data-i18n="f.lemon">Sodi Lemon</h3>
+              <p class="flav__line" data-i18n="f.lemon.line">Electric citrus energy.</p>
+              <ul class="flav__formats"><li data-fmt="can" data-i18n="fmt.can">330ml can</li><li data-fmt="pet" data-i18n="fmt.pet">400ml PET bottle</li></ul>
+            </div>
+            <div class="flav" data-flav="orange">
+              <h3 class="flav__name" data-i18n="f.orange">Sodi Orange</h3>
+              <p class="flav__line" data-i18n="f.orange.line">Deep bold citrus crush.</p>
+              <ul class="flav__formats"><li data-fmt="can" data-i18n="fmt.can">330ml can</li><li data-fmt="pet" data-i18n="fmt.pet">400ml PET bottle</li></ul>
+            </div>
+          </div>
+        </div>
+
+        <div class="lineup__ring" role="group" aria-label="Sodi cans and bottles">
+          <span class="lineup__pedestal" aria-hidden="true"></span>
+        </div>
+
+        <div class="lineup__nav">
+          <p class="lineup__count" aria-hidden="true"><b>01</b> / 08</p>
+          <button class="lineup__arrow" type="button" data-step="-1" aria-label="Previous"><span aria-hidden="true">←</span></button>
+          <button class="lineup__arrow" type="button" data-step="1" aria-label="Next"><span aria-hidden="true">→</span></button>
+        </div>
+      </div>
+    </section>
+    <!-- ============ STORY ============ -->
+    <section class="era" id="story" aria-labelledby="story-title">
+      <div class="era__inner">
+        <div class="era__head">
+          <p class="eyebrow" data-i18n="story.eyebrow">Altitude</p>
+          <h2 class="era__title" id="story-title"><span data-i18n="story.t1">A new era</span> <span class="era__accent" data-i18n="story.t2">of Sodi</span></h2>
+        </div>
+        <div class="era__copy">
+          <p class="era__lead" data-i18n="story.lead">Sodi was born in Egypt — not to follow the rule, but to rewrite it.</p>
+          <p data-i18n="story.p1">In a market built on legacy, we chose boldness. In a world of average, we chose attitude. This is soda for the new generation.</p>
+          <p class="era__kicker" data-i18n="story.p2">Dark enough to stand out. Bold enough to be remembered.</p>
+        </div>
+
+        <ul class="era__stats" aria-label="Sodi in numbers">
+          <li><b data-count="4">4</b><span data-i18n="stat.flavours">Flavors</span></li>
+          <li><b data-count="2">2</b><span data-i18n="stat.formats">Formats</span></li>
+          <li><b data-count="0">0</b><span data-i18n="stat.comp">Compromises</span></li>
+          <li><b>∞</b><span data-i18n="stat.alt">Altitude</span></li>
+        </ul>
+
+        <ul class="era__pillars">
+          <li class="era__pillar era__pillar--lime">
+            <h3 data-i18n="p1.t">Crafted bold</h3>
+            <p data-i18n="p1.d">Every flavor profile is engineered for maximum impact. No subtlety, no apologies.</p>
+          </li>
+          <li class="era__pillar era__pillar--orange">
+            <h3 data-i18n="p2.t">Born Egyptian</h3>
+            <p data-i18n="p2.d">Rooted in a culture of rich history, built for a global future. Authentic power from the streets of Cairo.</p>
+          </li>
+          <li class="era__pillar era__pillar--cola">
+            <h3 data-i18n="p3.t">Built different</h3>
+            <p data-i18n="p3.d">From the matte finish of our cans to the intense carbonation of our pour. Everything is intentional.</p>
+          </li>
+        </ul>
+      </div>
+    </section>
+
+    <!-- ============ FOUNDER ============ -->
+    <section class="maker" aria-labelledby="founder-name">
+      <div class="maker__inner">
+        <figure class="maker__photo">
+          <span class="maker__shape" aria-hidden="true"></span>
+          <img src="img/founder.jpg" alt="Adam Karrar, founder of Sodi" width="640" height="960" loading="lazy">
+          <figcaption class="maker__badge" data-i18n="founder.role">Founder &amp; visionary</figcaption>
+        </figure>
+        <div class="maker__text">
+          <p class="eyebrow" data-i18n="founder.eyebrow">The mind behind Sodi</p>
+          <h2 class="maker__name" id="founder-name" data-i18n="founder.name">Adam Karrar</h2>
+          <p class="maker__bio" data-i18n-html="founder.bioHtml">Adam built this brand from the ground up — a relentless belief that Egypt deserves <mark>a soda brand the world would fear.</mark></p>
+          <ul class="maker__traits">
+            <li data-i18n="trait.1">Bold</li>
+            <li data-i18n="trait.2">Calculated</li>
+            <li data-i18n="trait.3">Unapologetic</li>
+          </ul>
+        </div>
+      </div>
+    </section>
+    <!-- ============ FLAVOR WALL (was: visual archive) ============ -->
+    <section class="flavwall" id="archive" aria-labelledby="archive-title">
+      <div class="flavwall__head">
+        <p class="eyebrow" data-i18n="arc.title">Gallery</p>
+        <h2 class="flavwall__title" id="archive-title" data-i18n="arc.sub">Every can. Every bottle. Every flavor.</h2>
+      </div>
+      <ul class="flavwall__row">
+        <li class="fw fw--cola is-open" tabindex="0" data-i="0">
+          <span class="fw__label" aria-hidden="true" data-i18n="f.cola.short">Cola</span>
+          <div class="fw__products" aria-hidden="true">
+            <img class="fw__bottle" src="img/bottle-cola.webp" alt="" width="266" height="900" loading="lazy">
+            <img class="fw__can" src="img/can-cola.webp" alt="" width="343" height="900" loading="lazy">
+          </div>
+          <div class="fw__info">
+            <h3 class="fw__name" data-i18n="f.cola">Sodi Cola</h3>
+            <p class="fw__line" data-i18n="f.cola.line">The dark classic. Unapologetic flavor.</p>
+            <ul class="flav__formats"><li data-i18n="fmt.can">330ml can</li><li data-i18n="fmt.pet">400ml PET bottle</li></ul>
+          </div>
+        </li>
+        <li class="fw fw--zero" tabindex="0" data-i="1">
+          <span class="fw__label" aria-hidden="true" data-i18n="f.zero.short">Zero</span>
+          <div class="fw__products" aria-hidden="true">
+            <img class="fw__bottle" src="img/bottle-zero.webp" alt="" width="266" height="900" loading="lazy">
+            <img class="fw__can" src="img/can-zero.webp" alt="" width="343" height="900" loading="lazy">
+          </div>
+          <div class="fw__info">
+            <h3 class="fw__name" data-i18n="f.zero">Sodi Cola Zero</h3>
+            <p class="fw__line" data-i18n="f.zero.line">Maximum impact. Zero sugar.</p>
+            <ul class="flav__formats"><li data-i18n="fmt.can">330ml can</li><li data-i18n="fmt.pet">400ml PET bottle</li></ul>
+          </div>
+        </li>
+        <li class="fw fw--lemon" tabindex="0" data-i="2">
+          <span class="fw__label" aria-hidden="true" data-i18n="f.lemon.short">Lemon</span>
+          <div class="fw__products" aria-hidden="true">
+            <img class="fw__bottle" src="img/bottle-lemon.webp" alt="" width="266" height="900" loading="lazy">
+            <img class="fw__can" src="img/can-lemon.webp" alt="" width="343" height="900" loading="lazy">
+          </div>
+          <div class="fw__info">
+            <h3 class="fw__name" data-i18n="f.lemon">Sodi Lemon</h3>
+            <p class="fw__line" data-i18n="f.lemon.line">Electric citrus energy.</p>
+            <ul class="flav__formats"><li data-i18n="fmt.can">330ml can</li><li data-i18n="fmt.pet">400ml PET bottle</li></ul>
+          </div>
+        </li>
+        <li class="fw fw--orange" tabindex="0" data-i="3">
+          <span class="fw__label" aria-hidden="true" data-i18n="f.orange.short">Orange</span>
+          <div class="fw__products" aria-hidden="true">
+            <img class="fw__bottle" src="img/bottle-orange.webp" alt="" width="266" height="900" loading="lazy">
+            <img class="fw__can" src="img/can-orange.webp" alt="" width="343" height="900" loading="lazy">
+          </div>
+          <div class="fw__info">
+            <h3 class="fw__name" data-i18n="f.orange">Sodi Orange</h3>
+            <p class="fw__line" data-i18n="f.orange.line">Deep bold citrus crush.</p>
+            <ul class="flav__formats"><li data-i18n="fmt.can">330ml can</li><li data-i18n="fmt.pet">400ml PET bottle</li></ul>
+          </div>
+        </li>
+      </ul>
+    </section>
+    <!-- ============ CONTACT ============ -->
+    <section class="reach" id="contact" aria-labelledby="contact-title">
+      <div class="reach__inner">
+        <div class="reach__intro">
+          <p class="eyebrow" data-i18n="c.connect">Connect with us</p>
+          <h2 class="reach__title" id="contact-title"><span data-i18n="c.t1">Reach</span> <span class="reach__accent" data-i18n="c.t2">out</span></h2>
+        </div>
+
+        <div class="reach__card">
+          <img class="reach__can" src="img/can-lemon.webp" alt="" width="343" height="900" loading="lazy" aria-hidden="true">
+          <form class="form" action="mailto:management@sodicola.com" method="post" enctype="text/plain" novalidate>
+            <label class="field"><span data-i18n="c.name">Name</span><input name="name" autocomplete="name" required></label>
+            <label class="field"><span data-i18n="c.email">Email</span><input name="email" type="email" autocomplete="email" required></label>
+            <label class="field field--wide"><span data-i18n="c.msg">Message</span><textarea name="message" rows="3" required></textarea></label>
+            <p class="form__error" role="alert" hidden data-i18n="c.err">Fill in all three — we want to hear you properly.</p>
+            <div class="form__foot">
+              <button class="form__send" type="submit"><span data-i18n="c.send">Send it</span><i class="form__arrow" aria-hidden="true">→</i></button>
+              <p class="form__note" data-i18n="c.note">Opens your email app, addressed to our team.</p>
+            </div>
+          </form>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="ftr">
+    <div class="ftr__inner">
+      <div class="ftr__brand">
+        <img class="ftr__logo" src="img/logo.png" alt="Sodi" width="1287" height="400" loading="lazy">
+        <p class="ftr__line" data-i18n="f.line">Built in Egypt. Made for the world. Not your average soda.</p>
+      </div>
+      <nav class="ftr__col" aria-labelledby="ftr-explore">
+        <h3 class="ftr__h" id="ftr-explore" data-i18n="f.explore">Explore</h3>
+        <ul>
+          <li><a href="#flavours" data-i18n="nav.flavours">Flavors</a></li>
+          <li><a href="#story" data-i18n="nav.story">Our story</a></li>
+          <li><a href="#archive" data-i18n="nav.archive">Gallery</a></li>
+          <li><a href="#contact" data-i18n="nav.contact">Contact</a></li>
+        </ul>
+      </nav>
+      <div class="ftr__col">
+        <h3 class="ftr__h" data-i18n="f.connect">Connect</h3>
+        <ul>
+          <li><a href="https://instagram.com/sodicola" target="_blank" rel="noopener">Instagram</a></li>
+          <li><a href="https://tiktok.com/@sodicola" target="_blank" rel="noopener">TikTok</a></li>
+          <li><a href="mailto:management@sodicola.com">management@<wbr>sodicola.com</a></li>
+          <li data-i18n="c.city">Cairo, Egypt</li>
+        </ul>
+      </div>
+    </div>
+    <div class="ftr__legal">
+      <p>© 2026 Sodicola. <span data-i18n="f.rights">All rights reserved.</span></p>
+      <p><a href="https://www.sodicola.com/privacy" data-i18n="f.privacy">Privacy policy</a> · <a href="https://www.sodicola.com/terms" data-i18n="f.terms">Terms of service</a></p>
+    </div>
+  </footer>
+
+  <script src="js/i18n.js"></script>
+  <script src="https://cdn.jsdelivr.net/npm/gsap@3.13.0/dist/gsap.min.js" defer></script>
+  <script src="https://cdn.jsdelivr.net/npm/gsap@3.13.0/dist/ScrollTrigger.min.js" defer></script>
+  <script src="https://cdn.jsdelivr.net/npm/lenis@1.3.4/dist/lenis.min.js" defer></script>
+  <script src="js/main.js" defer></script>
+</body>
+</html>
