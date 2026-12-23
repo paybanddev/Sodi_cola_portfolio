@@ -1,151 +1,93 @@
-/* Copy for both languages. English mirrors the HTML; Arabic comes from Sodi's own site.
-   Runs synchronously at the end of <body> so Arabic paints without a flash of English. */
+/* Copy for both languages. English mirrors the HTML.
+   Runs at the end of <body> so Arabic paints without a flash of English; SODI.use(lang) switches live. */
 (function () {
   var D = {
     en: {
-      skip: 'Skip to content',
-      'nav.flavours': 'Flavors', 'nav.story': 'Our story', 'nav.archive': 'Gallery', 'nav.contact': 'Contact',
-      'hero.a': 'Soda is', 'hero.soda': 'Soda', 'hero.is': 'is',
-      'hero.tag': 'Not your average soda. Born in Egypt. Built to stand out.',
-      'hero.sticker': 'Born in Egypt',
-      'hero.scroll': 'Scroll',
-      'cta.flavours': 'Explore flavors', 'cta.archive': 'View gallery', 'cta.reach': 'Reach out',
-      tapeA: ['Soda is Sodi', 'Not your average', 'Born in Egypt', 'Zero compromises', 'Crafted bold', 'Dark enough to stand out'],
-      tapeB: ['Bold enough to be remembered', 'Soda for the new generation', 'Built different', 'Absolute altitude'],
-      'man.eyebrow': 'Bold enough to stand out',
-      'man.lead': 'In a market built on legacy, we chose <mark>boldness.</mark>',
-      'man.rest': 'Sodi is the new standard of premium refreshment.',
-      'fact.1': 'Born in Egypt', 'fact.2': 'Zero compromises', 'fact.3': 'Absolute altitude',
-      'man.text': 'In a market built on legacy, we chose <em class="u">boldness.</em> Sodi is the new standard of premium refreshment. Zero compromises. Absolute altitude.',
-      'shift.title': 'The line-up',
-      'f.cola.short': 'Cola', 'f.zero.short': 'Zero', 'f.lemon.short': 'Lemon', 'f.orange.short': 'Orange',
-      'f.cola': 'Sodi Cola', 'f.cola.line': 'The dark classic. Unapologetic flavor.',
-      'f.zero': 'Sodi Cola Zero', 'f.zero.line': 'Maximum impact. Zero sugar.',
-      'f.lemon': 'Sodi Lemon', 'f.lemon.line': 'Electric citrus energy.',
-      'f.orange': 'Sodi Orange', 'f.orange.line': 'Deep bold citrus crush.',
-      'fmt.can': '330ml can', 'fmt.pet': '400ml PET bottle',
-      'story.eyebrow': 'Altitude', 'story.t1': 'A new era', 'story.t2': 'of Sodi',
-      'story.lead': 'Sodi was born in Egypt — not to follow the rule, but to rewrite it.',
-      'story.p1': 'In a market built on legacy, we chose boldness. In a world of average, we chose attitude. This is soda for the new generation.',
-      'story.p2': 'Dark enough to stand out. Bold enough to be remembered.',
-      'stat.flavours': 'Flavors', 'stat.formats': 'Formats', 'stat.comp': 'Compromises', 'stat.alt': 'Altitude',
-      'p1.t': 'Crafted bold', 'p1.d': 'Every flavor profile is engineered for maximum impact. No subtlety, no apologies.',
-      'p2.t': 'Born Egyptian', 'p2.d': 'Rooted in a culture of rich history, built for a global future. Authentic power from the streets of Cairo.',
-      'p3.t': 'Built different', 'p3.d': 'From the matte finish of our cans to the intense carbonation of our pour. Everything is intentional.',
-      'founder.role': 'Founder & visionary', 'founder.name': 'Adam Karrar', 'founder.eyebrow': 'The mind behind Sodi',
-      'founder.bioHtml': 'Adam built this brand from the ground up — a relentless belief that Egypt deserves <mark>a soda brand the world would fear.</mark>',
-      'trait.1': 'Bold', 'trait.2': 'Calculated', 'trait.3': 'Unapologetic',
-      'founder.bio': 'The mind behind Sodi. Adam built this brand from the ground up — a relentless belief that Egypt deserves a soda brand the world would fear. Bold, calculated, unapologetic.',
-      'arc.title': 'Gallery', 'arc.sub': 'Every can. Every bottle. Every flavor.',
-      'arc.hint': 'Grab one. Throw it.', 'arc.hintTouch': 'Tap one. Watch it pop.', 'arc.shuffle': 'Shake the fridge',
-      'c.t1': 'Reach', 'c.t2': 'out', 'c.sub': 'Built in Egypt. Made for the world.',
-      'c.where': 'Where', 'c.city': 'Cairo, Egypt', 'c.mail': 'Email', 'c.social': 'Follow',
-      'c.name': 'Name', 'c.email': 'Email', 'c.msg': 'Message',
-      'c.connect': 'Connect with us', 'c.note': 'Opens your email app, addressed to our team.', 'f.explore': 'Explore', 'f.connect': 'Connect', 'founder.scrawl': 'Bold. Calculated. Unapologetic.', 'c.sentDone': 'Cracked open. Check your mail app.',
-      'c.err': 'Fill in all three — we want to hear you properly.', 'c.send': 'Send it', 'c.sent': 'Opening your mail app…',
-      'f.line': 'Built in Egypt. Made for the world. Not your average soda.',
-      'f.rights': 'All rights reserved.', 'f.privacy': 'Privacy policy', 'f.terms': 'Terms of service',
-      cursorDrag: 'Throw', cursorTilt: 'Tilt', prev: 'Previous', next: 'Next',
+      tapeA: ['Sip it.. Love it', 'New, not secondary', 'Naturally bold', 'Dare to try', 'Born in Egypt'],
+      tapeB: ['Different flavors. Same attitude', 'Unapologetically you', 'A little more fizz', 'Made in Egypt'],
+      'f.cola': 'Cola', 'f.zero': 'Zero Cola', 'f.orange': 'Orange', 'f.lemon': 'Lemon',
+      'con.opened': 'Your email app should be open now. If nothing happened, write to management@sodicola.com.',
+      'con.hello': 'Hello Sodi, from ',
       langLabel: 'التبديل إلى العربية', langShort: 'عربي',
-      title: 'Sodi — Soda is Sodi. Not your average soda, born in Egypt.'
+      title: 'Sodi — Sip it.. Love it'
     },
     ar: {
-      skip: 'تخطَّ إلى المحتوى',
-      'nav.flavours': 'النكهات', 'nav.story': 'قصتنا', 'nav.archive': 'المعرض', 'nav.contact': 'تواصل',
-      'hero.a': 'صودا هي', 'hero.soda': 'صودا', 'hero.is': 'هي',
-      'hero.tag': 'ليست مشروبًا عاديًا. وُلدت في مصر. صُنعت للتميز.',
-      'hero.sticker': 'وُلدت في مصر',
-      'hero.scroll': 'مرر',
-      'cta.flavours': 'اكتشف النكهات', 'cta.archive': 'شاهد المعرض', 'cta.reach': 'تواصل معنا',
-      tapeA: ['صودا هي صودي', 'ليست للجميع', 'وُلدت في مصر', 'صفر تنازلات', 'مصنوعة بجرأة', 'مظلمة بما يكفي للتميز'],
-      tapeB: ['جريئة بما يكفي لتُحفر في الذاكرة', 'صودي لجيلٍ جديد', 'مختلفة بطبعها', 'ارتفاع مطلق'],
-      'man.eyebrow': 'جريئة بما يكفي للتميز',
-      'man.lead': 'في سوق مبني على الإرث والتقليد، اخترنا <mark>الجرأة.</mark>',
-      'man.rest': 'صودي هي المعيار الجديد للانتعاش الفاخر.',
-      'fact.1': 'وُلدت في مصر', 'fact.2': 'صفر تنازلات', 'fact.3': 'ارتفاع مطلق',
-      'man.text': 'في سوق مبني على الإرث والتقليد، اخترنا <em class="u">الجرأة.</em> صودي هي المعيار الجديد للانتعاش الفاخر. صفر تنازلات. ارتفاع مطلق.',
-      'shift.title': 'التشكيلة',
-      'f.cola.short': 'كولا', 'f.zero.short': 'زيرو', 'f.lemon.short': 'ليمون', 'f.orange.short': 'برتقال',
-      'f.cola': 'صودي كولا', 'f.cola.line': 'الكلاسيك المظلم. نكهة بلا اعتذار.',
-      'f.zero': 'صودي كولا زيرو', 'f.zero.line': 'تأثير أقصى. بدون سكر.',
-      'f.lemon': 'صودي ليمون', 'f.lemon.line': 'طاقة حمضية كهربائية.',
-      'f.orange': 'صودي برتقال', 'f.orange.line': 'برتقال جريء وعميق.',
-      'fmt.can': 'علبة 330 مل', 'fmt.pet': 'زجاجة PET 400 مل',
-      'story.eyebrow': 'ارتفاع', 'story.t1': 'عهد جديد', 'story.t2': 'لصودي',
-      'story.lead': 'وُلدت صودي في مصر — ليس لتتبع القاعدة، بل لتعيد كتابتها.',
-      'story.p1': 'في سوق مبني على الإرث، اخترنا الجرأة. في عالم مليء بالعادي، اخترنا الأسلوب. هذا صودي لجيلٍ جديدٍ.',
-      'story.p2': 'مظلم بما يكفي للتميز. جريء بما يكفي ليُحفر في الذاكرة.',
-      'stat.flavours': 'نكهات', 'stat.formats': 'أحجام', 'stat.comp': 'تنازلات', 'stat.alt': 'ارتفاع',
-      'p1.t': 'مصنوعة بجرأة', 'p1.d': 'كل نكهة مصممة لأقصى تأثير. لا مجاملات، لا اعتذارات.',
-      'p2.t': 'مولودة مصرية', 'p2.d': 'متجذرة في حضارة غنية، مبنية لمستقبل عالمي. قوة أصيلة من شوارع القاهرة.',
-      'p3.t': 'مختلفة بطبعها', 'p3.d': 'من الطلاء المطفي للعلب إلى شدة الفوران عند السكب. كل شيء مقصود.',
-      'founder.role': 'المؤسس والرؤيوي', 'founder.name': 'آدم كرار', 'founder.eyebrow': 'العقل وراء صودي',
-      'founder.bioHtml': 'بنى آدم هذه العلامة من الصفر — إيمان راسخ بأن مصر تستحق <mark>مشروبًا يهابه العالم.</mark>',
-      'trait.1': 'جريء', 'trait.2': 'محسوب', 'trait.3': 'لا يعتذر',
-      'founder.bio': 'العقل وراء صودي. بنى آدم هذه العلامة من الصفر — إيمان راسخ بأن مصر تستحق مشروبًا يهابه العالم. جريء، محسوب، لا يعتذر.',
-      'arc.title': 'المعرض', 'arc.sub': 'كل علبة. كل زجاجة. كل نكهة.',
-      'arc.hint': 'امسك واحدة وارمِها.', 'arc.hintTouch': 'المس واحدة وشوف الفوران.', 'arc.shuffle': 'هزّ الثلاجة',
-      'c.t1': 'تواصل', 'c.t2': 'معنا', 'c.sub': 'صُنعت في مصر. للعالم كله.',
-      'c.where': 'المكان', 'c.city': 'القاهرة، مصر', 'c.mail': 'البريد', 'c.social': 'تابعنا',
-      'c.name': 'الاسم', 'c.email': 'البريد الإلكتروني', 'c.msg': 'الرسالة',
-      'concept': 'تصميم مقترح — ليس موقع صودي الرسمي', 'c.connect': 'تواصل معنا', 'c.note': 'يفتح تطبيق البريد لديك موجّهًا إلى فريقنا.', 'f.explore': 'استكشف', 'f.connect': 'تواصل', 'founder.scrawl': 'جريء. محسوب. لا يعتذر.', 'c.sentDone': 'اتفتحت! شوف تطبيق البريد.',
-      'c.err': 'املأ الخانات الثلاث — نريد أن نسمعك جيدًا.', 'c.send': 'أرسل', 'c.sent': 'جارٍ فتح البريد…',
-      'f.line': 'صُنعت في مصر. للعالم كله. ليست مشروبًا عاديًا.',
-      'f.rights': 'جميع الحقوق محفوظة.', 'f.privacy': 'سياسة الخصوصية', 'f.terms': 'شروط الخدمة',
-      cursorDrag: 'ارمِ', cursorTilt: 'حرّك', prev: 'السابق', next: 'التالي',
+      skip: 'روح للمحتوى',
+      'nav.flavours': 'الطعم', 'nav.attitude': 'الشخصية', 'nav.sizes': 'الأحجام', 'nav.founder': 'المؤسس', 'nav.contact': 'كلمنا',
+      'hero.a': 'دوقها..', 'hero.b': 'حبها',
+      'hero.lead': 'انتعاش بفوران زيادة شوية.',
+      'cta.flavours': 'شوف الطعم', 'cta.open': 'افتحها',
+      's1.t': 'لفّ. تسسس. يلا.', 's1.d': 'لفة واحدة وتصحى.',
+      's2.t': 'كلها زوايا.', 's2.d': 'الإزازة مضلعة زي شكل الليبل بالظبط.',
+      's3.t': 'مستحيل متشوفهاش.', 's3.d': 'مايلة لقدام وبإطار أسود، على وش كل إزازة.',
+      's4.t': 'دايمًا ساقع.', 's4.d': 'مكعب التلج بتاعنا على كل ليبل. فرحان، قلقان أو متعصب، حسب اليوم.',
+      's5.t': 'مفيش حاجة مستخبية.', 's5.a': 'سعر حراري و', 's5.b': 'جرام سكر في كل 100 مل. صنع في مصر.',
+      's6.t': 'صبّ بقى.', 's6.d': 'مع صحابك، مع الأكل، أو وإنت في السكة.',
+      'sea.p': 'طعم تعرفه، طاقة كتير، وشخصية لوحدها. صودي هنا عشان يدي لكل يوم شرارة جديدة.', 'sea.drop': 'ارمي مكعب تلج',
+      'flv.note': 'لكل 100 مل.',
+      tapeA: ['دوقها.. حبها', 'جديد، مش بديل', 'جريء بطبعه', 'اتجرأ وجرّب', 'اتولد في مصر'],
+      tapeB: ['طعم مختلف. نفس الشخصية', 'من غير لف ودوران', 'فوران زيادة شوية', 'صنع في مصر'],
+      'pour.t': 'أكتر من مجرد مشروب غازي.',
+      'flv.t': 'طعم مختلف. نفس الشخصية.',
+      'f.cola': 'كولا', 'f.zero': 'زيرو كولا', 'f.orange': 'برتقال', 'f.lemon': 'ليمون',
+      'f.cola.line': 'الكلاسيك الغامق. طعم من غير اعتذار.',
+      'f.zero.line': 'أقصى تأثير. من غير سكر.',
+      'f.orange.line': 'برتقال جريء للآخر.',
+      'f.lemon.line': 'طاقة ليمون بتكهرب.',
+      'fact.kcal': 'سعر حراري', 'fact.sugar': 'سكر',
+      'size.can': 'كانز 330 مل', 'size.pet': '400 مل', 'size.litre': '1 لتر', 'size.petlong': 'إزازة 400 مل', 'size.litrelong': 'إزازة 1 لتر',
+      'man.text': 'في حاجات بطبيعتها مبتعرفش تبقى هادية. مش بتعرف تعدّي من غير ما تلفت النظر. في سوق الناس فيه متعودة على اختيارات معينة، أسهل حاجة إننا نقدم نفسنا كبديل. لكن أجرأ حاجة إننا ندخل السوق كالاختيار الأول.',
+      'a1.t': 'جديد، مش بديل.', 'a1.d': 'جديد.. بس مش جاي ياخد دور. جاي يعمل لنفسه دور.',
+      'a2.t': 'جريء بطبعه.', 'a2.d': 'الفوران مش مجرد صفة. ده شخصية.',
+      'a3.t': 'اتجرأ وجرّب.', 'a3.d': 'بقالك سنين بتطلب نفس المشروب. إدّي المعتاد إجازة النهارده.',
+      'a4.t': 'إنت، من غير اعتذار.', 'a4.d': 'لبسك، مزيكتك، هوايتك الغريبة. من غير لف ودوران، دوّر على اللي شبهك.',
+      'siz.t': 'لكل لحظة صودي.',
+      'siz.p': 'اختار الحجم اللي يناسب لحظتك. دوس على أي واحدة وغيّر طعمها.',
+      'siz.can': 'وإنت في السكة', 'siz.pet': 'بريك وصحاب', 'siz.litre': 'للسفرة كلها',
+      'fnd.name': 'آدم كرار', 'fnd.role': 'المؤسس وصاحب الرؤية',
+      'fnd.bio': 'آدم بنى البراند ده من الصفر، بإيمان إن مصر تستحق مشروب غازي العالم كله يعمله حساب.',
+      'con.t': 'قول حاجة.',
+      'con.p': 'عايز تبيع صودي، أو تعمل معانا حاجة، أو عندك رأي جريء؟ اكتب لفريقنا في القاهرة.',
+      'con.hot': 'الخط الساخن',
+      'con.name': 'الاسم', 'con.email': 'الإيميل', 'con.msg': 'الرسالة',
+      'con.err': 'املا التلات خانات بإيميل صحيح عشان نعرف نرد عليك.',
+      'con.send': 'افتح في تطبيق الإيميل', 'con.note': 'هيفتح تطبيق الإيميل عندك والرسالة جاهزة للإرسال.',
+      'con.opened': 'المفروض تطبيق الإيميل فتح دلوقتي. لو محصلش حاجة، اكتب لنا على management@sodicola.com.',
+      'con.hello': 'أهلاً صودي، من ',
+      'ftr.rights': 'كل الحقوق محفوظة.', 'ftr.privacy': 'سياسة الخصوصية', 'ftr.terms': 'شروط الخدمة',
       langLabel: 'Switch to English', langShort: 'EN',
-      title: 'صودي — صودا هي صودي. ليست مشروبًا عاديًا، وُلدت في مصر.'
+      title: 'صودي — دوقها.. حبها'
     }
   };
 
   var hash = location.hash.replace('#', '');
-  var lang = hash === 'ar' ? 'ar' : hash === 'en' ? 'en' : (new URLSearchParams(location.search).get('lang') === 'ar' ? 'ar' : 'en');
-  var t = D[lang];
-  window.SODI = { lang: lang, t: t };
+  var stored = null;
+  try { stored = sessionStorage.getItem('sodi-lang'); } catch (e) {}
+  // #ar / #en choose the language; a section link such as #sizes keeps the current one.
+  var lang = hash === 'ar' || hash === 'en' ? hash : (stored === 'ar' ? 'ar' : 'en');
+  // The HTML is English: remember it, so the page can switch back and forth without reloading.
+  var texts = [].map.call(document.querySelectorAll('[data-i18n]'), function (el) { return { el: el, k: el.getAttribute('data-i18n'), en: el.textContent }; });
+  var labels = [].map.call(document.querySelectorAll('[data-i18n-label]'), function (el) { return { el: el, k: el.getAttribute('data-i18n-label'), en: el.getAttribute('aria-label') }; });
+  var html = document.documentElement, btn = document.querySelector('[data-lang-toggle]');
+  var S = window.SODI = { lang: 'en', t: D.en, use: use };
 
-  var html = document.documentElement;
-  html.lang = lang;
-  html.dir = lang === 'ar' ? 'rtl' : 'ltr';
-  document.title = t.title;
-
-  if (lang !== 'en') {
-    document.querySelectorAll('[data-i18n]').forEach(function (el) {
-      var v = t[el.getAttribute('data-i18n')];
-      if (v != null) el.textContent = v;
-    });
-    document.querySelectorAll('[data-i18n-html]').forEach(function (el) {
-      var v = t[el.getAttribute('data-i18n-html')];
-      if (v != null) el.innerHTML = v;
-    });
-  }
-
-  var otherLang = lang === 'ar' ? 'en' : 'ar';
-  var other = D[otherLang];
-
-  // Twins: the same line in the other language, so both scripts live in the design.
-  document.querySelectorAll('[data-twin]').forEach(function (el) {
-    var v = other[el.getAttribute('data-twin')];
-    if (v != null) { el.textContent = v; el.lang = otherLang; }
-  });
-
-  // Tapes: tape B mixes in the other language. Enough copies to loop seamlessly.
-  document.querySelectorAll('[data-i18n-tape]').forEach(function (track) {
-    var isA = track.getAttribute('data-i18n-tape') === 'a';
-    var html = '';
-    if (isA) {
-      html = t.tapeA.map(function (w) { return '<span>' + w + '</span>'; }).join('');
-    } else {
-      t.tapeB.forEach(function (w, i) {
-        html += '<span>' + w + '</span>';
-        if (other.tapeA[i]) html += '<span class="tw" lang="' + otherLang + '">' + other.tapeA[i] + '</span>';
-      });
+  function use(next) {
+    var t = D[next], first = !S.done;
+    S.lang = next; S.t = t; S.done = true;
+    try { sessionStorage.setItem('sodi-lang', next); } catch (e) {}
+    html.lang = next; html.dir = next === 'ar' ? 'rtl' : 'ltr'; document.title = t.title;
+    if (!first || next !== 'en') {
+      texts.forEach(function (x) { x.el.textContent = next === 'en' || t[x.k] == null ? x.en : t[x.k]; });
+      labels.forEach(function (x) { x.el.setAttribute('aria-label', next === 'en' || t[x.k] == null ? x.en : t[x.k]); });
     }
-    track.innerHTML = html + html + html + html;
-  });
-
-  var btn = document.querySelector('[data-lang-toggle]');
-  if (btn) {
+    // Marquee tapes: four copies so the loop is seamless.
+    document.querySelectorAll('[data-i18n-tape]').forEach(function (track) {
+      var words = track.getAttribute('data-i18n-tape') === 'a' ? t.tapeA : t.tapeB;
+      var one = words.map(function (w) { return '<span>' + w + '</span><i></i>'; }).join('');
+      track.innerHTML = one + one + one + one;
+    });
     btn.setAttribute('aria-label', t.langLabel);
     btn.querySelector('span').textContent = t.langShort;
   }
+  use(lang);
 })();
